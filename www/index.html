@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المنصة التعليمية المطوّرة — التعلم التفاعلي</title>
+  <meta name="description" content="منصة تعليمية عربية تفاعلية تعمل بدون إنترنت مع دروس مطوّرة، اختبارات فورية، ومختبرات علمية ورياضية تفاعلية للصفوف 5 إلى 12." />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">م</div>
+        <div>
+          <h1>المنصة التعليمية</h1>
+          <span class="badge">النسخة المطوّرة</span>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="التنقل الرئيسي">
+        <button class="nav-btn active" data-view="home">
+          <span>🏠</span><span>الرئيسية</span>
+        </button>
+        <button class="nav-btn" data-view="curriculum">
+          <span>📚</span><span>المناهج والدروس</span>
+        </button>
+        <button class="nav-btn" data-view="labs">
+          <span>🔬</span><span>المختبرات التفاعلية</span>
+        </button>
+        <button class="nav-btn" data-view="quizzes">
+          <span>✅</span><span>الاختبارات السريعة</span>
+        </button>
+        <button class="nav-btn" data-view="vocab">
+          <span>🗣️</span><span>المفردات والنطق</span>
+        </button>
+        <button class="nav-btn" data-view="favorites">
+          <span>⭐</span><span>المفضلة والملاحظات</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="progress-mini">
+          <div class="progress-mini-row">
+            <span>التقدم الكلي</span>
+            <strong id="sidebarProgressText">0%</strong>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="sidebarProgressFill" style="width:0%"></div>
+          </div>
+        </div>
+        <button class="theme-btn" id="themeToggle" type="button">☀️ الوضع الفاتح</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn mobile-only" id="menuToggle" type="button" aria-label="القائمة">☰</button>
+        <div class="search-wrap">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input id="globalSearch" type="search" placeholder="ابحث في الدروس، القوانين، المفردات أو المختبرات..." autocomplete="off" />
+        </div>
+        <div class="grade-picker">
+          <label for="gradeFilter">الصف:</label>
+          <select id="gradeFilter">
+            <option value="all">جميع الصفوف (5–12)</option>
+          </select>
+        </div>
+      </header>
+
+      <section class="content" id="viewContainer"></section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="sims.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

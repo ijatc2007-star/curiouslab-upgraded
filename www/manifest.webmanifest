@@ -1,0 +1,10 @@
+{
+  "name": "المنصة التعليمية المطوّرة",
+  "short_name": "المنصة المطوّرة",
+  "start_url": "index.html",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#0b1120",
+  "theme_color": "#0284c7"
+}

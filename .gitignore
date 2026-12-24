@@ -1,0 +1,13 @@
+# Build outputs & binaries (publish to GitHub Releases instead)
+launcher/dist/
+*.exe
+*.apk
+*.aab
+
+# Secrets & OS files
+.env
+.env.*
+*.jks
+*.keystore
+*.pem
+.DS_Store
